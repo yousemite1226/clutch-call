@@ -63,13 +63,17 @@ the whole game is `index.html` (~47 KB). State machine:
 
 ## JetBrains tooling
 
-<!-- TODO before submission: replace with the real workflow once the JetBrains tools
-     have actually been used — which IDE/Junie/Air was used, for what, and commit the
-     .idea/.junie folder as supporting evidence. Do not claim usage that has not happened. -->
-Not yet recorded: the JetBrains trial codes (All Products Pack and AI Ultimate) have
-been delivered by email but not yet redeemed. Before submission this section will be
-replaced with the real record — which tool was used for what — and the `.idea`/`.junie`
-evidence folder committed. No JetBrains usage is claimed until it has happened.
+We redeemed the hackathon's All Products Pack and AI Ultimate licenses and used
+**Junie CLI (26.9.7)** on this project. Junie read the single-file game, authored
+the project guidelines in [`.junie/AGENTS.md`](.junie/AGENTS.md) (architecture,
+the seven modes, booth flow, single-file conventions, smoke-test procedure), and
+made an accessibility pass over `index.html` — descriptive `aria-label`s on every
+interactive control (mode buttons, start/flow buttons, HUD, initials entry,
+operator panel) — then verified the embedded script still parses. We diffed the
+result line by line before accepting it: only accessibility attributes changed,
+zero gameplay, scoring, timing or visual changes. The `.junie/` directory is
+committed in this repo as evidence; see also
+[`AI_WORKFLOW.md`](AI_WORKFLOW.md) for the full workflow record.
 
 ## Verification
 
